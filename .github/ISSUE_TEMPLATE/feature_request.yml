@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a change to a DocPipe workflow.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe your workflow and where you get stuck.
+      placeholder: I export one chapter at a time and re-enter the same page ranges each time.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How should DocPipe help?
+      description: Give an example of the input and the result you want.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: What have you already tried? Omit private notes and credentials.
