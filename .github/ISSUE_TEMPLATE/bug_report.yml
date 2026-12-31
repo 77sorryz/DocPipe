@@ -51,3 +51,10 @@ body:
     attributes:
       label: Minimal example or screenshot
       description: Use fictional content. Remove private notes, file paths and credentials before posting.
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Would you like to work on this issue?
+      description: Leave this unchecked if you prefer another contributor to take it.
+      options:
+        - label: I am willing to submit a pull request for this issue.
